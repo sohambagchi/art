@@ -1,7 +1,6 @@
 const SOCIALS = [
-  { label: 'Instagram', handle: '@yourhandle', url: 'https://instagram.com/yourhandle' },
-  { label: 'Twitter / X', handle: '@yourhandle', url: 'https://x.com/yourhandle' },
-  { label: 'Vimeo', handle: 'vimeo.com/yourhandle', url: 'https://vimeo.com/yourhandle' },
+  { label: 'Instagram', handle: '@sohambagc.hi', url: 'https://instagram.com/sohambagc.hi' },
+  { label: 'YouTube', handle: '@sohambagc_hi', url: 'https://youtube.com/@sohambagc_hi' },
 ]
 
 export default function Contact() {
@@ -35,7 +34,7 @@ export default function Contact() {
           Email
         </p>
         <a
-          href="mailto:hello@artist.com"
+          href="mailto:sohambagchi@outlook.com"
           style={{
             fontFamily: 'var(--font-heading)',
             fontSize: 'clamp(1.2rem, 2.5vw, 1.8rem)',
@@ -46,7 +45,7 @@ export default function Contact() {
             transition: 'border-color 0.2s',
           }}
         >
-          hello@artist.com
+          sohambagchi@outlook.com
         </a>
       </div>
 
