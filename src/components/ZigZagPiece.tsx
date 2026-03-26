@@ -35,9 +35,18 @@ export default function ZigZagPiece({ piece, index, showPoster, category }: ZigZ
   const [hovered, setHovered] = useState(false)
 
   // Build image list: poster first (index 0 = perfectly upright), then rest
-  const images = showPoster && piece.poster
+  let images = showPoster && piece.poster
     ? [piece.poster, ...piece.images.map(img => img.src)]
     : piece.images.map(img => img.src)
+
+  if (category === 'sculptures') {
+    const getThumbnailUrl = (src: string) => {
+      // e.g. /content/images/sculptures/image.jpg -> /content/images/sculptures/image-thumb.webp
+      if (src.includes('-thumb.')) return src;
+      return src.replace(/\.(jpg|jpeg|png|webp)$/i, '-thumb.webp');
+    }
+    images = images.map(src => getThumbnailUrl(src))
+  }
 
   // Unique transition name for this piece's poster element (matched in PieceDetailLayout)
   const transitionName = `poster-${category}-${piece.slug}`
